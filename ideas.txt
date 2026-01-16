@@ -1,0 +1,66 @@
+Ideas para proyectos:
+
+1.angular-springboot-task-manager
+    Frontend: Angular
+    Backend: Spring Boot
+    DB: PstgreSQL
+    Auth: JWT
+    Docker
+    Funcionalidades:
+      - Login/Registro
+      - CRUD completo 
+      - Roles (USER/ADMIN)
+      - Consumo de API REST
+      - Formularios reactivos
+      - Guards en Angular
+    README:
+      - Descripcion clara del proyecto 
+      - Tecnologias usadas
+      - Arquitectura
+      - Capturas de pantalla
+      - Como ejecutar el proyecto
+      - Endpoints principales
+2.angular-enterprise-dashboard
+    Debe mostrar: 
+      - Arquitectura modular
+      - Lazy loading
+      - Guards
+      - Services bien estructurados
+      - RxJS
+      - Buen diseno de componentes
+    Puedes hacer: 
+      - Dashboard empresarial
+      - Panel de gestion
+      - Aplicacion tipo CRM ligera
+3.Plataforma de analisis de habitos personales
+  Funcionalidades:
+    - Registro/Login
+    - Registro diario de habitos
+    - Graficas (Charts.js)
+    - Filtros por fechas
+    - Insights simples
+  Stack:
+    - Angular
+    - springBoot (API)
+    - PostgreSQL
+    - JWT
+4.Aplicacion social de videojuegos
+    Una especie de 'Letterbox/MyAnimeList'
+    Funcionalidades:
+      - Buscar contenido (API externa)
+      - Listas personalizadas
+      - Ratings
+      - Comentarios
+      - Perfil publico
+5.Plataforma para artistas
+    Web donde artistas:
+      - Suben trabajos
+      - Organizan portfolios
+      - Reciben solicitudes
+      - Gestionan citas
+    Features:
+      - Galeria visual
+      - Calendario
+      - Formulario de contacto
+      - Roles (artista/cliente)
+
