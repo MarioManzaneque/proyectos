@@ -38,4 +38,9 @@ export class Login implements OnInit {
       }
     })
   }
+
+  onRegister(): void{
+    this.router.navigate(['/auth/register'])
+  }
+
 }
